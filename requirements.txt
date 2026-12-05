@@ -1,0 +1,9 @@
+numpy
+opencv-python
+scikit-image
+scikit-learn
+joblib
+pandas
+Pillow
+streamlit>=1.33
+tensorflow>=2.15
